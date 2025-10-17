@@ -1,7 +1,15 @@
 {
-  "name": "node-starter",
+  "name": "knex-named-migrations",
   "private": true,
+  "version": "0.0.0",
+  "description": "Custom-named Knex migrations that work on StackBlitz (pg-mem)",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "mk-migration": "node scripts/mk-migration.js",
+    "migrate:latest": "node scripts/run-migrations.js"
+  },
+  "dependencies": {
+    "knex": "^3.1.0",
+    "pg-mem": "^3.0.5",
+    "pg": "^8.11.3"
   }
 }
