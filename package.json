@@ -5,7 +5,8 @@
   "description": "Custom-named Knex migrations that work on StackBlitz (pg-mem)",
   "scripts": {
     "mk-migration": "node scripts/mk-migration.js",
-    "migrate:latest": "node scripts/run-migrations.js"
+    "migrate:latest": "node scripts/run-migrations.js",
+    "knex": "NODE_OPTIONS=\"--require ./patch-knex-naming.js\" knex"
   },
   "dependencies": {
     "knex": "^3.1.0",
